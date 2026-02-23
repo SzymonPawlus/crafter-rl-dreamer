@@ -1,0 +1,25 @@
+defaults:
+  - config
+  - _self_
+
+# Remote Profile (16GB VRAM) - Standard DreamerV3 settings for Crafter
+
+steps: 1000000
+prefill: 10000
+replay_size: 1000000
+
+# Standard Architecture
+rssm_dim: 1024
+rssm_hidden: 1024
+cnn_depth: 48
+mlp_layers: 4
+mlp_units: 400
+
+# Standard Batches
+batch_size: 16
+batch_length: 64
+
+# Standard frequency
+train_every: 5
+eval_every: 10000
+save_every: 10000

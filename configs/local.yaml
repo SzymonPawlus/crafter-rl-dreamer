@@ -1,0 +1,25 @@
+defaults:
+  - config
+  - _self_
+
+# Local Profile (3GB VRAM) - optimized for minimal memory usage
+
+steps: 100000
+prefill: 100
+replay_size: 10000
+
+# Minimal Architecture
+rssm_dim: 256
+rssm_hidden: 256
+cnn_depth: 16
+mlp_layers: 2
+mlp_units: 128
+
+# Tiny Batches
+batch_size: 4
+batch_length: 16
+
+# Reduced frequency
+train_every: 10
+eval_every: 1000
+save_every: 1000
